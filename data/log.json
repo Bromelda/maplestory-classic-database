@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "turkey",
+  "field": "level",
+  "old": 20,
+  "new": 10,
+  "text": "Turkey: LEVEL 20 → 10"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "turkey",
+  "field": "hp",
+  "old": 18550,
+  "new": 3440,
+  "text": "Turkey: HP 18550 → 3440"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "turkey",
+  "field": "exp",
+  "old": 64,
+  "new": 33,
+  "text": "Turkey: EXP 64 → 33"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "turkey",
+  "field": "atk",
+  "old": 86,
+  "new": 24,
+  "text": "Turkey: ATK 86 → 24"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "lorang",
+  "field": "wdef",
+  "old": 20,
+  "new": 10,
+  "text": "Lorang: WDEF 20 → 10"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "monster_changed",
+  "monster": "clang",
+  "field": "wdef",
+  "old": 20,
+  "new": 10,
+  "text": "Clang: WDEF 20 → 10"
+ },
+ {
   "date": "2026-11-23",
   "type": "monster_changed",
   "monster": "red_snail",
