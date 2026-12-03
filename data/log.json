@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-03",
+  "type": "quest_removed",
+  "text": "Quest removed or ended: Midnight Rest Quest"
+ },
+ {
   "date": "2026-12-02",
   "type": "monster_changed",
   "monster": "turkey",
