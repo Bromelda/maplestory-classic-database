@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-04",
+  "type": "drop_new",
+  "monster": "zombie_mushmom",
+  "item": "ilbi_throwing_stars",
+  "rate": null,
+  "text": "Zombie Mushmom now drops Ilbi Throwing Stars"
+ },
+ {
   "date": "2026-12-03",
   "type": "quest_removed",
   "text": "Quest removed or ended: Midnight Rest Quest"
