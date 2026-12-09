@@ -1,7 +1,15 @@
 [
  {
+  "id": 49783,
+  "name": "[Completed] Scheduled Game Update - December 9, 2026",
+  "category": "maintenance",
+  "date": "2026-12-09",
+  "summary": "The maintenance has been completed and we have extended Cash Shop items in your inventory for 4 hours.",
+  "url": "https://www.nexon.com/maplestory/news/maintenance/49783/scheduled-game-update-december-9-2026"
+ },
+ {
   "id": 49578,
-  "name": "December Update: Hearth and Hollow Patch Notes",
+  "name": "[Updated 12/9] December Update: Hearth and Hollow Patch Notes",
   "category": "update",
   "date": "2026-12-08",
   "summary": "Click here to read the patch notes for the December Update: Hearth and Hollow.",
@@ -14,14 +22,6 @@
   "date": "2026-12-08",
   "summary": "Holiday Aurora Stamp Deals, Mystery Styles, and more!",
   "url": "https://www.nexon.com/maplestory/news/sale/49176/classic-world-cash-shop-update-dec-9"
- },
- {
-  "id": 49783,
-  "name": "Scheduled Game Update - December 9, 2026",
-  "category": "maintenance",
-  "date": "2026-12-07",
-  "summary": "MapleStory Classic World will be performing a scheduled maintenance starting on Wednesday, December 9, 2026 at 7:00 AM PST (10:00 AM EST / 4:00 PM CET / 2:00 AM AEDT December 10).",
-  "url": "https://www.nexon.com/maplestory/news/maintenance/49783/scheduled-game-update-december-9-2026"
  },
  {
   "id": 49181,
